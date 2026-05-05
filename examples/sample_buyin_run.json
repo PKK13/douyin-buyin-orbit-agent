@@ -1,0 +1,492 @@
+{
+  "generated_at": "2026-04-07T23:37:56",
+  "summary": {
+    "total_cards": 6,
+    "selection_batches_used": 1,
+    "min_monthly_sales": 1000.0,
+    "fit_count": 5,
+    "trial_count": 1,
+    "cautious_count": 0,
+    "detail_success_count": 0,
+    "detail_partial_count": 2,
+    "detail_unstable_count": 4,
+    "detail_not_attempted_count": 0
+  },
+  "cards": [
+    {
+      "card_index": 0,
+      "title": "ZOZ糯米子[天鹅湖]法式纯欲风缎面鱼尾连衣裙一裙四穿女晚礼长裙",
+      "raw_text": "ZOZ糯米子[天鹅湖]法式纯欲风缎面鱼尾连衣裙一裙四穿女晚礼长裙\n流量扶持\n券\n减20\n现货\n到手价 ¥199.9\n月销 2,105\n佣金\n5\n%\n赚¥10\n加选品车\n糯米子微胖定制\n89分",
+      "image_url": "https://p3-aio.ecombdimg.com/ecom-shop-material/jpeg_m_7fe50206abd5c10c903e1c7fcc37b86e_sx_1957659_www2000-2000~tplv-qzsgku4lz6-wallet:210:0:q75.awebp",
+      "tags": [
+        "5"
+      ],
+      "coupon_text": "减20",
+      "price": 199.9,
+      "monthly_sales_text": "2,105",
+      "monthly_sales_value": 2105.0,
+      "commission_rate": 5.0,
+      "estimated_earnings": 10.0,
+      "shop_name": "糯米子微胖定制",
+      "shop_score": 89.0,
+      "ranking_tag": "",
+      "score": 75,
+      "decision": "可试",
+      "confidence": "中",
+      "reasons": [
+        "风格词命中: 长裙、法式、连衣裙",
+        "价格带可试: 199.9",
+        "月销验证稳定: 2,105",
+        "佣金率偏低: 5%",
+        "单件预估收益可接受: 10.0",
+        "店铺分高: 89分",
+        "带流量扶持",
+        "现货"
+      ],
+      "detail_probe": {
+        "attempted": true,
+        "status": "detail_api_unstable",
+        "message": "当前网络不稳定，请稍后再试",
+        "code": 11001,
+        "popup_url": "https://buyin.jinritemai.com/dashboard/merch-picking-library/merch-promoting?commodity_id=3812206544695722237&commodity_location=1&id=3812206544695722237&pick_first_source=%E7%99%BE%E5%BA%94&pick_second_source=%E9%80%89%E5%93%81%E5%B9%BF%E5%9C%BA&pick_third_source=category_recommend&pick_source_id=&product_id=3812021753643925840&shop_id=69770150&search_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&log_pb=20260407231337AAA945FC11881129F1FE&session_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&recommend_reason_type=&recommend_reason_text=&recall_source=FIRST%23prefer_shop_v2_recalls%3A152%3A7+%7C+&is_outside_log=1&only_query_params=1&activity_id=&universal_append=1&pre_universal_unit_params=%257B%2522recall_source%2522%253A%2522FIRST%2523prefer_shop_v2_recalls%253A152%253A7%2520%257C%2520%2522%252C%2522product_id%2522%253A%25223812021753643925840%2522%252C%2522commodity_id%2522%253A%25223812206544695722237%2522%252C%2522commodity_location%2522%253A1%252C%2522search_id%2522%253A%25222240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66%2522%252C%2522log_pb%2522%253A%252220260407231337AAA945FC11881129F1FE%2522%257D&decision_enter_from=pc.selection_square.recommend_main&btm_ppre=a10091.b089178.c809509.d0&btm_pre=a10091.b24215.c644093.d595042_i0&btm_show_id=9f9f303e-39f8-4725-855a-763994fbcb87&pre_universal_page_params_id=99c421b0-e7a1-415f-9541-e4bcfb34c0d8&universal_page_params_id=ed737bab-8a4b-4603-8ab5-f30b4b18a76b",
+        "commodity_id": "3812206544695722237",
+        "product_id": "3812021753643925840",
+        "shop_id": "69770150",
+        "page_text_length": 82,
+        "detail_ready": false,
+        "detail_data": {},
+        "request_payloads": [
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3812206544695722237\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3812206544695722237\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "error": "Expecting value: line 1 column 1 (char 0)"
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3812206544695722237\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3812206544695722237\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          }
+        ]
+      },
+      "selection_batch_index": 0
+    },
+    {
+      "card_index": 1,
+      "title": "尤莱特 夏季圣米格尔气质高级显瘦遮设计感韩版时尚宽松连衣裙",
+      "raw_text": "尤莱特 夏季圣米格尔气质高级显瘦遮设计感韩版时尚宽松连衣裙\n商家投千川\n流量扶持\n分期免息\n到手价 ¥129.9\n月销 1,155\n团长\n17\n%\n投放期12%\n加选品车\n入选韩版连衣裙爆款榜",
+      "image_url": "https://p9-aio.ecombdimg.com/ecom-shop-material/fnjSmGDU_m_df3cccf2cdab2a67fabc9148c61cc5ea_sx_1044004_www798-798~tplv-qzsgku4lz6-wallet:210:0:q75.awebp",
+      "tags": [
+        "商家投千川",
+        "分期免息",
+        "团长",
+        "17",
+        "投放期12%"
+      ],
+      "coupon_text": "",
+      "price": 129.9,
+      "monthly_sales_text": "1,155",
+      "monthly_sales_value": 1155.0,
+      "commission_rate": 17.0,
+      "estimated_earnings": null,
+      "shop_name": "",
+      "shop_score": null,
+      "ranking_tag": "入选韩版连衣裙爆款榜",
+      "score": 90,
+      "decision": "适合",
+      "confidence": "中",
+      "reasons": [
+        "风格词命中: 设计感、连衣裙、显瘦、气质",
+        "价格带适合短视频冲动消费: 129.9",
+        "月销验证稳定: 1,155",
+        "佣金率高: 17%",
+        "带流量扶持",
+        "榜单背书: 入选韩版连衣裙爆款榜"
+      ],
+      "detail_probe": {
+        "attempted": true,
+        "status": "detail_api_unstable",
+        "message": "当前网络不稳定，请稍后再试",
+        "code": 11001,
+        "popup_url": "https://buyin.jinritemai.com/dashboard/merch-picking-library/merch-promoting?commodity_id=3694009498768394562&commodity_location=2&id=3694009498768394562&pick_first_source=%E7%99%BE%E5%BA%94&pick_second_source=%E9%80%89%E5%93%81%E5%B9%BF%E5%9C%BA&pick_third_source=category_recommend&pick_source_id=&product_id=3694006489262981495&shop_id=56988275&search_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&log_pb=20260407231337AAA945FC11881129F1FE&session_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&recommend_reason_type=201&recommend_reason_text=%E5%85%A5%E9%80%89%E9%9F%A9%E7%89%88%E8%BF%9E%E8%A1%A3%E8%A3%99%E7%88%86%E6%AC%BE%E6%A6%9C&recall_source=viking_pick_recalls%3A135%3A-0.823171%2CFIRST%23viking_pick_efficient_recalls%3A117%3A-0.823171+%7C+&is_outside_log=1&only_query_params=1&activity_id=3886177&activity_url=https%3A%2F%2Fhaohuo.jinritemai.com%2Fecommerce%2Ftrade%2Fdetail%2Findex.html%3Fins_activity_param%3D0Bq2kMfd-3k%26id%3D3694006489262981495%26origin_type%3Dpc_buyin_group&universal_append=1&pre_universal_unit_params=%257B%2522recall_source%2522%253A%2522viking_pick_recalls%253A135%253A-0.823171%252CFIRST%2523viking_pick_efficient_recalls%253A117%253A-0.823171%2520%257C%2520%2522%252C%2522product_id%2522%253A%25223694006489262981495%2522%252C%2522commodity_id%2522%253A%25223694009498768394562%2522%252C%2522commodity_location%2522%253A2%252C%2522search_id%2522%253A%25222240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66%2522%252C%2522log_pb%2522%253A%252220260407231337AAA945FC11881129F1FE%2522%257D&decision_enter_from=pc.selection_square.recommend_main&btm_ppre=a10091.b089178.c809509.d0&btm_pre=a10091.b24215.c644093.d595042_i1&btm_show_id=9f9f303e-39f8-4725-855a-763994fbcb87&pre_universal_page_params_id=99c421b0-e7a1-415f-9541-e4bcfb34c0d8&universal_page_params_id=e3454fe0-72a2-447d-a5e2-158c49687d73",
+        "commodity_id": "3694009498768394562",
+        "product_id": "3694006489262981495",
+        "shop_id": "56988275",
+        "page_text_length": 82,
+        "detail_ready": false,
+        "detail_data": {},
+        "request_payloads": [
+          {
+            "status": 200,
+            "error": "Expecting value: line 1 column 1 (char 0)"
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"3886177\"},\"biz_id\":\"3694009498768394562\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3694009498768394562\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3694009498768394562\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"3886177\"},\"biz_id\":\"3694009498768394562\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          }
+        ]
+      },
+      "selection_batch_index": 0
+    },
+    {
+      "card_index": 2,
+      "title": "春季新款韩系温柔风黄色针织衫遮肉显瘦碎花半身裙时尚气质两件套",
+      "raw_text": "春季新款韩系温柔风黄色针织衫遮肉显瘦碎花半身裙时尚气质两件套\n流量扶持\n现货\n包邮\n到手价 ¥59.9\n月销 3,602\n佣金\n10\n%\n赚¥5.9\n加选品车\n神仙甜女装\n90分",
+      "image_url": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_d1bb77a893c2de09dadf753c4273ec54_sx_1567992_www1306-1306~tplv-qzsgku4lz6-wallet:210:0:q75.awebp",
+      "tags": [
+        "10"
+      ],
+      "coupon_text": "",
+      "price": 59.9,
+      "monthly_sales_text": "3,602",
+      "monthly_sales_value": 3602.0,
+      "commission_rate": 10.0,
+      "estimated_earnings": 5.9,
+      "shop_name": "神仙甜女装",
+      "shop_score": 90.0,
+      "ranking_tag": "",
+      "score": 99,
+      "decision": "适合",
+      "confidence": "中",
+      "reasons": [
+        "风格词命中: 两件套、韩系、碎花、显瘦、温柔",
+        "价格带适合短视频冲动消费: 59.9",
+        "月销验证强: 3,602",
+        "佣金率可做: 10%",
+        "店铺分高: 90分",
+        "带流量扶持",
+        "包邮",
+        "现货"
+      ],
+      "detail_probe": {
+        "attempted": true,
+        "status": "detail_api_success_unparsed",
+        "message": "详情接口返回成功，但页面仍未刷出可解析数据",
+        "code": 0,
+        "popup_url": "https://buyin.jinritemai.com/dashboard/merch-picking-library/merch-promoting?commodity_id=3742884685894779293&commodity_location=3&id=3742884685894779293&pick_first_source=%E7%99%BE%E5%BA%94&pick_second_source=%E9%80%89%E5%93%81%E5%B9%BF%E5%9C%BA&pick_third_source=category_recommend&pick_source_id=&product_id=3742883300692328566&shop_id=158369766&search_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&log_pb=20260407231337AAA945FC11881129F1FE&session_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&recommend_reason_type=&recommend_reason_text=&recall_source=ucf_u2u_invert_recalls%3A39%3A0.301557%2CFIRST%23i2v_search_recalls%3A8%3A-0+%7C+&is_outside_log=1&only_query_params=1&activity_id=&universal_append=1&pre_universal_unit_params=%257B%2522recall_source%2522%253A%2522ucf_u2u_invert_recalls%253A39%253A0.301557%252CFIRST%2523i2v_search_recalls%253A8%253A-0%2520%257C%2520%2522%252C%2522product_id%2522%253A%25223742883300692328566%2522%252C%2522commodity_id%2522%253A%25223742884685894779293%2522%252C%2522commodity_location%2522%253A3%252C%2522search_id%2522%253A%25222240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66%2522%252C%2522log_pb%2522%253A%252220260407231337AAA945FC11881129F1FE%2522%257D&decision_enter_from=pc.selection_square.recommend_main&btm_ppre=a10091.b089178.c809509.d0&btm_pre=a10091.b24215.c644093.d595042_i2&btm_show_id=9f9f303e-39f8-4725-855a-763994fbcb87&pre_universal_page_params_id=99c421b0-e7a1-415f-9541-e4bcfb34c0d8&universal_page_params_id=c90170b9-9e5c-408d-941a-a9c5f63e91de",
+        "commodity_id": "3742884685894779293",
+        "product_id": "3742883300692328566",
+        "shop_id": "158369766",
+        "page_text_length": 82,
+        "detail_ready": false,
+        "detail_data": {},
+        "request_payloads": [
+          {
+            "status": 200,
+            "error": "Expecting value: line 1 column 1 (char 0)"
+          },
+          {
+            "status": 200,
+            "error": "Expecting value: line 1 column 1 (char 0)"
+          },
+          {
+            "status": 200,
+            "error": "Expecting value: line 1 column 1 (char 0)"
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3742884685894779293\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 0,
+            "msg": "",
+            "has_data": true
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3742884685894779293\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 0,
+            "msg": "",
+            "has_data": true
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3742884685894779293\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3742884685894779293\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          }
+        ]
+      },
+      "selection_batch_index": 0
+    },
+    {
+      "card_index": 3,
+      "title": "【仙子之吻】绝美显白神仙粉！人鱼抹胸一字肩显瘦收腰气质新款上衣",
+      "raw_text": "【仙子之吻】绝美显白神仙粉！人鱼抹胸一字肩显瘦收腰气质新款上衣\n流量扶持\n券\n20减3\n现货\n到手价 ¥79\n月销 5,644\n佣金\n18\n%\n赚¥14.2\n加选品车\nYori尤你穿搭馆\n91分",
+      "image_url": "https://p3-aio.ecombdimg.com/ecom-shop-material/png_m_4aa024e298bc5b4fbc18ed77f1afab9f_sx_2520308_www1197-1197~tplv-qzsgku4lz6-wallet:210:0:q75.awebp",
+      "tags": [
+        "20减3",
+        "18"
+      ],
+      "coupon_text": "",
+      "price": 79.0,
+      "monthly_sales_text": "5,644",
+      "monthly_sales_value": 5644.0,
+      "commission_rate": 18.0,
+      "estimated_earnings": 14.2,
+      "shop_name": "Yori尤你穿搭馆",
+      "shop_score": 91.0,
+      "ranking_tag": "",
+      "score": 99,
+      "decision": "适合",
+      "confidence": "中",
+      "reasons": [
+        "风格词命中: 收腰、显瘦、气质",
+        "价格带适合短视频冲动消费: 79.0",
+        "月销验证强: 5,644",
+        "佣金率高: 18%",
+        "单件预估收益可接受: 14.2",
+        "店铺分高: 91分",
+        "带流量扶持",
+        "现货"
+      ],
+      "detail_probe": {
+        "attempted": true,
+        "status": "detail_api_success_unparsed",
+        "message": "详情接口返回成功，但页面仍未刷出可解析数据",
+        "code": 0,
+        "popup_url": "https://buyin.jinritemai.com/dashboard/merch-picking-library/merch-promoting?commodity_id=3807543288374886638&commodity_location=4&id=3807543288374886638&pick_first_source=%E7%99%BE%E5%BA%94&pick_second_source=%E9%80%89%E5%93%81%E5%B9%BF%E5%9C%BA&pick_third_source=category_recommend&pick_source_id=&product_id=3807541061409178036&shop_id=174085241&search_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&log_pb=20260407231337AAA945FC11881129F1FE&session_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&recommend_reason_type=&recommend_reason_text=&recall_source=FIRST%23hidden_follow_u2u_bg_recalls%3A161%3A-999+%7C+&is_outside_log=1&only_query_params=1&activity_id=&universal_append=1&pre_universal_unit_params=%257B%2522recall_source%2522%253A%2522FIRST%2523hidden_follow_u2u_bg_recalls%253A161%253A-999%2520%257C%2520%2522%252C%2522product_id%2522%253A%25223807541061409178036%2522%252C%2522commodity_id%2522%253A%25223807543288374886638%2522%252C%2522commodity_location%2522%253A4%252C%2522search_id%2522%253A%25222240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66%2522%252C%2522log_pb%2522%253A%252220260407231337AAA945FC11881129F1FE%2522%257D&decision_enter_from=pc.selection_square.recommend_main&btm_ppre=a10091.b089178.c809509.d0&btm_pre=a10091.b24215.c644093.d595042_i3&btm_show_id=9f9f303e-39f8-4725-855a-763994fbcb87&pre_universal_page_params_id=99c421b0-e7a1-415f-9541-e4bcfb34c0d8&universal_page_params_id=14f2c7f6-4aaf-427e-9058-df6066779678",
+        "commodity_id": "3807543288374886638",
+        "product_id": "3807541061409178036",
+        "shop_id": "174085241",
+        "page_text_length": 85,
+        "detail_ready": false,
+        "detail_data": {},
+        "request_payloads": [
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3807543288374886638\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 0,
+            "msg": "",
+            "has_data": true
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3807543288374886638\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 0,
+            "msg": "",
+            "has_data": true
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3807543288374886638\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3807543288374886638\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          }
+        ]
+      },
+      "selection_batch_index": 0
+    },
+    {
+      "card_index": 4,
+      "title": "茶歇法式碎花刺绣连衣裙女装2026新款温柔风小清新收腰显瘦吊带裙",
+      "raw_text": "茶歇法式碎花刺绣连衣裙女装2026新款温柔风小清新收腰显瘦吊带裙\n流量扶持\n运费险\n现货\n到手价 ¥89.9\n月销 2,787\n佣金\n15\n%\n赚¥13.4\n加选品车\n熙美衣品严选女装\n91分",
+      "image_url": "https://p3-aio.ecombdimg.com/ecom-shop-material/xiesHoHT_m_09a29277c7b0822fba9038fd7c8ec838_sx_456407_www800-800~tplv-qzsgku4lz6-wallet:210:0:q75.awebp",
+      "tags": [
+        "15"
+      ],
+      "coupon_text": "",
+      "price": 89.9,
+      "monthly_sales_text": "2,787",
+      "monthly_sales_value": 2787.0,
+      "commission_rate": 15.0,
+      "estimated_earnings": 13.4,
+      "shop_name": "熙美衣品严选女装",
+      "shop_score": 91.0,
+      "ranking_tag": "",
+      "score": 100,
+      "decision": "适合",
+      "confidence": "中",
+      "reasons": [
+        "风格词命中: 收腰、碎花、法式、连衣裙、显瘦",
+        "价格带适合短视频冲动消费: 89.9",
+        "月销验证稳定: 2,787",
+        "佣金率高: 15%",
+        "单件预估收益可接受: 13.4",
+        "店铺分高: 91分",
+        "带流量扶持",
+        "带运费险",
+        "现货"
+      ],
+      "detail_probe": {
+        "attempted": true,
+        "status": "detail_api_unstable",
+        "message": "当前网络不稳定，请稍后再试",
+        "code": 11001,
+        "popup_url": "https://buyin.jinritemai.com/dashboard/merch-picking-library/merch-promoting?commodity_id=3688701409722765507&commodity_location=5&id=3688701409722765507&pick_first_source=%E7%99%BE%E5%BA%94&pick_second_source=%E9%80%89%E5%93%81%E5%B9%BF%E5%9C%BA&pick_third_source=category_recommend&pick_source_id=&product_id=3688697145080283420&shop_id=119650683&search_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&log_pb=20260407231337AAA945FC11881129F1FE&session_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&recommend_reason_type=&recommend_reason_text=&recall_source=FIRST%23i2v_search_recalls%3A12%3A-1+%7C+&is_outside_log=1&only_query_params=1&activity_id=&universal_append=1&pre_universal_unit_params=%257B%2522recall_source%2522%253A%2522FIRST%2523i2v_search_recalls%253A12%253A-1%2520%257C%2520%2522%252C%2522product_id%2522%253A%25223688697145080283420%2522%252C%2522commodity_id%2522%253A%25223688701409722765507%2522%252C%2522commodity_location%2522%253A5%252C%2522search_id%2522%253A%25222240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66%2522%252C%2522log_pb%2522%253A%252220260407231337AAA945FC11881129F1FE%2522%257D&decision_enter_from=pc.selection_square.recommend_main&btm_ppre=a10091.b089178.c809509.d0&btm_pre=a10091.b24215.c644093.d595042_i4&btm_show_id=9f9f303e-39f8-4725-855a-763994fbcb87&pre_universal_page_params_id=99c421b0-e7a1-415f-9541-e4bcfb34c0d8&universal_page_params_id=975966c2-f4e6-40aa-bf36-5585467688b1",
+        "commodity_id": "3688701409722765507",
+        "product_id": "3688697145080283420",
+        "shop_id": "119650683",
+        "page_text_length": 85,
+        "detail_ready": false,
+        "detail_data": {},
+        "request_payloads": [
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3688701409722765507\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3688701409722765507\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3688701409722765507\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3688701409722765507\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          }
+        ]
+      },
+      "selection_batch_index": 0
+    },
+    {
+      "card_index": 5,
+      "title": "法式洋气连衣裙高腰显瘦碎花夏季款吊带裙V领印花A字裙子AM25105",
+      "raw_text": "法式洋气连衣裙高腰显瘦碎花夏季款吊带裙V领印花A字裙子AM25105\n流量扶持\n券\n49减30\n运费险\n到手价 ¥139.9\n月销 1.08万\n佣金\n18\n%\n赚¥25.1\n加选品车\n入选碎花连衣裙爆款榜",
+      "image_url": "https://p9-aio.ecombdimg.com/ecom-shop-material/png_m_27eaf0023125d183a7ed69a4508b819d_sx_2586500_www1320-1320~tplv-qzsgku4lz6-wallet:210:0:q75.awebp",
+      "tags": [
+        "49减30",
+        "18"
+      ],
+      "coupon_text": "",
+      "price": 139.9,
+      "monthly_sales_text": "1.08万",
+      "monthly_sales_value": 10800.0,
+      "commission_rate": 18.0,
+      "estimated_earnings": 25.1,
+      "shop_name": "",
+      "shop_score": null,
+      "ranking_tag": "入选碎花连衣裙爆款榜",
+      "score": 100,
+      "decision": "适合",
+      "confidence": "中",
+      "reasons": [
+        "风格词命中: 碎花、法式、连衣裙、显瘦、吊带",
+        "价格带适合短视频冲动消费: 139.9",
+        "月销验证强: 1.08万",
+        "佣金率高: 18%",
+        "单件预估收益高: 25.1",
+        "带流量扶持",
+        "带运费险",
+        "榜单背书: 入选碎花连衣裙爆款榜"
+      ],
+      "detail_probe": {
+        "attempted": true,
+        "status": "detail_api_unstable",
+        "message": "当前网络不稳定，请稍后再试",
+        "code": 11001,
+        "popup_url": "https://buyin.jinritemai.com/dashboard/merch-picking-library/merch-promoting?commodity_id=3806140178293195210&commodity_location=6&id=3806140178293195210&pick_first_source=%E7%99%BE%E5%BA%94&pick_second_source=%E9%80%89%E5%93%81%E5%B9%BF%E5%9C%BA&pick_third_source=category_recommend&pick_source_id=&product_id=3806132299184079142&shop_id=267887401&search_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&log_pb=20260407231337AAA945FC11881129F1FE&session_id=2240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66&recommend_reason_type=201&recommend_reason_text=%E5%85%A5%E9%80%89%E7%A2%8E%E8%8A%B1%E8%BF%9E%E8%A1%A3%E8%A3%99%E7%88%86%E6%AC%BE%E6%A6%9C&recall_source=FIRST%23i2v_search_recalls%3A108%3A-9+%7C+&is_outside_log=1&only_query_params=1&activity_id=&universal_append=1&pre_universal_unit_params=%257B%2522recall_source%2522%253A%2522FIRST%2523i2v_search_recalls%253A108%253A-9%2520%257C%2520%2522%252C%2522product_id%2522%253A%25223806132299184079142%2522%252C%2522commodity_id%2522%253A%25223806140178293195210%2522%252C%2522commodity_location%2522%253A6%252C%2522search_id%2522%253A%25222240ef2d8a855155c5a83bb0482ffccf197cd99dd99017347d914442b8d79bf1dd083ccdc088b824cb13358782a5f41934d8f5168eba8b750ce1220dc100fd83221818976d6716302a7146bb649ead66%2522%252C%2522log_pb%2522%253A%252220260407231337AAA945FC11881129F1FE%2522%257D&decision_enter_from=pc.selection_square.recommend_main&btm_ppre=a10091.b089178.c809509.d0&btm_pre=a10091.b24215.c644093.d595042_i5&btm_show_id=9f9f303e-39f8-4725-855a-763994fbcb87&pre_universal_page_params_id=99c421b0-e7a1-415f-9541-e4bcfb34c0d8&universal_page_params_id=c95abb2f-2ea1-497b-9e9f-47698b985901",
+        "commodity_id": "3806140178293195210",
+        "product_id": "3806132299184079142",
+        "shop_id": "267887401",
+        "page_text_length": 82,
+        "detail_ready": false,
+        "detail_data": {},
+        "request_payloads": [
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3806140178293195210\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3806140178293195210\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"other_params\":{\"colonel_activity_id\":\"\"},\"biz_id\":\"3806140178293195210\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"core\",\"extra\":{}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          },
+          {
+            "status": 200,
+            "post_data": "{\"scene_info\":{\"request_page\":2},\"biz_id\":\"3806140178293195210\",\"biz_id_type\":2,\"enter_from\":\"pc.selection_square.recommend_main\",\"data_module\":\"pc-non-core\",\"extra\":{\"use_kol_product\":\"1\"}}",
+            "code": 11001,
+            "msg": "当前网络不稳定，请稍后再试",
+            "has_data": false
+          }
+        ]
+      },
+      "selection_batch_index": 0
+    }
+  ]
+}

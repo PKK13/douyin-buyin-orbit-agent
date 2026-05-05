@@ -1,0 +1,53 @@
+[
+  {
+    "title": "French floral dress set",
+    "price": 129.9,
+    "monthly_sales": 1155,
+    "commission_rate": 17.0,
+    "estimated_earnings": null,
+    "shop_score": null,
+    "decision": "fit",
+    "score": 90,
+    "detail_status": "detail_api_unstable",
+    "reasons": [
+      "strong style match",
+      "acceptable price band for short video testing",
+      "monthly sales verified above threshold",
+      "high commission rate"
+    ]
+  },
+  {
+    "title": "Soft yellow knit two-piece outfit",
+    "price": 59.9,
+    "monthly_sales": 3602,
+    "commission_rate": 10.0,
+    "estimated_earnings": 5.9,
+    "shop_score": 90.0,
+    "decision": "fit",
+    "score": 99,
+    "detail_status": "detail_api_success_unparsed",
+    "reasons": [
+      "clear style fit",
+      "strong monthly sales",
+      "solid shop score",
+      "good entry price for testing"
+    ]
+  },
+  {
+    "title": "Long floral dress with slim silhouette",
+    "price": 199.9,
+    "monthly_sales": 2105,
+    "commission_rate": 5.0,
+    "estimated_earnings": 10.0,
+    "shop_score": 89.0,
+    "decision": "trial",
+    "score": 75,
+    "detail_status": "detail_api_unstable",
+    "reasons": [
+      "style fit is acceptable",
+      "sales evidence exists",
+      "commission is relatively weak",
+      "higher price may reduce impulse conversion"
+    ]
+  }
+]
